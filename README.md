@@ -17,6 +17,7 @@ Web-based PDF tools fall into two categories: those that **upload your files to 
 *Tools that process PDFs entirely in your browser. Files never leave your device.*
 
 - [PDF Toolbox](https://pdftoolbox.tech) — Free browser-based PDF tools: compress, merge, split, convert, protect, and unlock PDFs. All processing happens client-side using WebAssembly and pdf-lib.js. No uploads, no registration, no limits.
+- [PDFfoto](https://pdffoto.com) — Free browser-based PDF and photo tools: compress a PDF to an exact size (100 KB, 200 KB, 1 MB), merge, split, rotate, sign, add page numbers and convert JPG to PDF. Processed client-side with pdf-lib and PDF.js; no upload, no sign-up, no watermark.
 - [SimplePDF](https://simplepdf.eu) — Online PDF editor that works in the browser. Fill forms, add text, sign documents. EU-hosted but files are processed client-side.
 - [PDFEscape](https://www.pdfescape.com) — Online PDF editor with form filling and annotation. Basic editing is client-side; some features require upload.
 
