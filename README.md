@@ -19,6 +19,7 @@ Web-based PDF tools fall into two categories: those that **upload your files to 
 - [PDF Toolbox](https://pdftoolbox.tech) — Free browser-based PDF tools: compress, merge, split, convert, protect, and unlock PDFs. All processing happens client-side using WebAssembly and pdf-lib.js. No uploads, no registration, no limits.
 - [SimplePDF](https://simplepdf.eu) — Online PDF editor that works in the browser. Fill forms, add text, sign documents. EU-hosted but files are processed client-side.
 - [PDFEscape](https://www.pdfescape.com) — Online PDF editor with form filling and annotation. Basic editing is client-side; some features require upload.
+- [FreeToolWise PDF Tools](https://www.freetoolwise.com/tools/pdf-tools) — Free browser-based PDF suite to redact (permanent pixel black-out), merge, split, compress, sign, protect, unlock, and convert PDFs entirely client-side using WebAssembly and pdf-lib. No uploads, no signup, no watermarks.
 
 ## Server-Side (Upload Required)
 
