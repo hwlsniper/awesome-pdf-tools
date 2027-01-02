@@ -20,6 +20,8 @@ Web-based PDF tools fall into two categories: those that **upload your files to 
 - [SimplePDF](https://simplepdf.eu) — Online PDF editor that works in the browser. Fill forms, add text, sign documents. EU-hosted but files are processed client-side.
 - [PDFEscape](https://www.pdfescape.com) — Online PDF editor with form filling and annotation. Basic editing is client-side; some features require upload.
 
+- [FreeSoftis JPG to PDF](https://freesoftis.com/tools/pdf/jpg-to-pdf) — Combine JPG, PNG or WebP images into one PDF entirely in your browser, with page size, orientation and margin options and drag-to-reorder pages. Free, no sign-up, and the page states images are never uploaded.
+
 ## Server-Side (Upload Required)
 
 *Popular tools that upload your files to their servers. Convenient but be mindful of privacy.*
